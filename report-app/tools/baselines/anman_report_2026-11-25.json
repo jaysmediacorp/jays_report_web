@@ -1,0 +1,37 @@
+{
+ "_說明": "從 Apps Script 報表截圖抄下來的數字（新潤安曼莊園，報表資料更新時間 2026-11-25 10:04）。換期間或換案子時，照這份格式抄新的報表數字。",
+ "project": "新潤安曼莊園",
+ "report_snapshot": "2026-11-25 10:04",
+ "ads_range": ["2026-11-11", "2026-11-24"],
+ "ga4_range": ["2026-11-04", "2026-11-24"],
+ "google_campaigns": {
+  "關鍵字_地區字_$1100": {"spend": 18387, "impressions": 23745, "clicks": 1159, "conversions": 2},
+  "關鍵字_品牌字_$1500": {"spend": 861, "impressions": 925, "clicks": 117, "conversions": 1},
+  "關鍵字_特區字_$1300": {"spend": 18110, "impressions": 22078, "clicks": 1020, "conversions": 0},
+  "關鍵字_需求字_$400": {"spend": 10034, "impressions": 3907, "clicks": 210, "conversions": 0},
+  "關鍵字_競品字_$400": {"spend": 19515, "impressions": 27633, "clicks": 1064, "conversions": 0},
+  "地圖廣告": {"spend": 16663, "impressions": 78581, "conversions": 54},
+  "YouTube_李佳玲2_1026-1108-1122": {"spend": 15383, "impressions": 162135, "video_views": 67641},
+  "YouTube_朱芳君2_1026-1108-1122": {"spend": 15233, "impressions": 115762, "video_views": 39132}
+ },
+ "google_channels": {
+  "SEARCH": {"spend": 66907, "ctr": 0.0456},
+  "PERFORMANCE_MAX": {"spend": 16663, "ctr": 0.0428, "conversions": 54},
+  "VIDEO": {"spend": 30615, "ctr": 0.0029, "conversions": 0}
+ },
+ "ga4": {
+  "activeUsers": 11859, "newUsers": 11391, "avgEngagementSecPerActiveUser": 24, "bounceRate": 0.724,
+  "sessions": 14455, "screenPageViews": 15844, "keyEvents": 368, "eventCount": 67177,
+  "day_2026-11-21": {"activeUsers": 827, "newUsers": 747},
+  "age": {"18-24": 50, "25-34": 234, "35-44": 395, "45-54": 913, "55-64": 1559, "65+": 840},
+  "device_mobile_pct": 0.941
+ },
+ "web_leads": {"total": 10, "meta": 9, "keyword": 1},
+ "meta": {
+  "spend": 609278, "impressions": 2343507, "reach": 2235383, "clicks": 14189, "engagements": 710587,
+  "video_views": 700308, "fb_leads": 102, "web_leads": 9, "creatives": 8, "audiences": 22,
+  "by_goal": {"名單": 305246, "流量": 118928, "互動": 110946, "觸及": 53248, "私訊": 20910},
+  "messages": 33
+ },
+ "overall": {"spend": 723463, "fb_leads": 102, "web_leads": 10, "leads": 112}
+}

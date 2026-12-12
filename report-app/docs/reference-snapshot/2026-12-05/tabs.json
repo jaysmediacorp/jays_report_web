@@ -1,0 +1,42 @@
+[
+ {
+  "label": "GA4 網站分析",
+  "id": "tab-ga4"
+ },
+ {
+  "label": "整體概覽",
+  "id": "tab-overview"
+ },
+ {
+  "label": "PMAX 分析",
+  "id": "tab-media_0"
+ },
+ {
+  "label": "關鍵字 分析",
+  "id": "tab-media_1"
+ },
+ {
+  "label": "YOUTUBE 分析",
+  "id": "tab-media_2"
+ },
+ {
+  "label": "META 分析",
+  "id": "tab-media_3"
+ },
+ {
+  "label": "其他 分析",
+  "id": "tab-media_4"
+ },
+ {
+  "label": "清除篩選",
+  "id": "tab-meta-leads"
+ },
+ {
+  "label": "名單聯繫轉換分析",
+  "id": "tab-leads-analysis"
+ },
+ {
+  "label": "優化建議與時事紀錄",
+  "id": "tab-opt"
+ }
+]
